@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>東亞移民流向美國・3D 地球桑基圖時間軸｜FY1820–FY2022</title>
+<title>東南亞移民流向美國・3D 地球桑基圖時間軸｜FY2013–FY2022</title>
 <style>
   :root {
     --navy: #071426;
@@ -439,39 +439,39 @@
 <body>
 <div class="page">
   <header class="hero">
-    <div class="eyebrow">3D GLOBE · SANKEY FLOW · FY1820–FY2022</div>
-    <h1>東亞移民流向美國・3D 地球桑基圖</h1>
+    <div class="eyebrow">3D GLOBE · SANKEY FLOW · FY2013–FY2022</div>
+    <h1>東南亞移民流向美國・3D 地球桑基圖</h1>
     <p class="subtitle">
-      立體地球上，每道弧線由一個東亞來源國連向美國，<strong>線條粗細代表該國占本期東亞移入美國人數的比例</strong>；
+      立體地球上，每道弧線由一個東南亞來源國連向美國，<strong>線條粗細代表該國占本期三國移入美國人數的比例</strong>；
       下方時間軸會自動逐段播放，呈現不同時期各國流入量與組成的變化。可隨時按「暫停」，或點選時間軸上任一時間段。
     </p>
     <div class="hero-row">
       <div class="source-pill">資料來源：美國國土安全部移民統計年鑑 2022</div>
       <div class="meta-strip">
-        <span>23 個時間段</span>
-        <span>5 個東亞來源國</span>
-        <span>線寬＝占本期東亞比例</span>
+        <span>10 個時間段</span>
+        <span>3 個東南亞來源國</span>
+        <span>線寬＝占本期三國比例</span>
         <span>拖曳可旋轉地球</span>
       </div>
     </div>
   </header>
 
   <section class="stage" id="stage">
-    <div id="globe" aria-label="東亞各國移入美國的 3D 弧線地圖"></div>
+    <div id="globe" aria-label="東南亞各國移入美國的 3D 弧線地圖"></div>
     <div class="badge-3d">3D 地球模式</div>
 
     <div class="hud hud-period">
       <div class="kicker"><span id="liveDot" class="live-dot"></span><span id="liveText">播放中</span></div>
-      <div class="period-title" id="periodTitle">1820–1829</div>
+      <div class="period-title" id="periodTitle">2013</div>
       <div class="period-sub">
-        <span class="type-badge" id="periodType">十年合計</span>
-        <span id="periodIndex">第 1 / 23 段</span>
+        <span class="type-badge" id="periodType">單一年度</span>
+        <span id="periodIndex">第 1 / 10 段</span>
       </div>
     </div>
 
     <div class="hud hud-stats">
       <div class="stat">
-        <div class="k">東亞合計</div>
+        <div class="k">三國合計</div>
         <div class="v"><span id="eastTotal">3</span><small>人</small></div>
       </div>
       <div class="stat">
@@ -479,18 +479,18 @@
         <div class="v"><span id="allTotal">128,502</span><small>人</small></div>
       </div>
       <div class="stat accent">
-        <div class="k">東亞占比</div>
+        <div class="k">三國占比</div>
         <div class="v"><span id="shareTotal">0.0</span><small>%</small></div>
       </div>
     </div>
 
     <div class="hud hud-legend">
-      <div class="legend-title"><span>本期各國比例</span><em>線寬＝占東亞比例</em></div>
+      <div class="legend-title"><span>本期各國比例</span><em>線寬＝占三國比例</em></div>
       <div id="legendRows"></div>
     </div>
 
     <div class="hud hud-hint">
-      <b>拖曳</b>旋轉地球・<b>滾輪</b>縮放<br>弧線粗細＝該國占本期東亞比例
+      <b>拖曳</b>旋轉地球・<b>滾輪</b>縮放<br>弧線粗細＝該國占本期三國比例
     </div>
 
     <div class="globe-fallback" id="globeFallback">
@@ -508,7 +508,7 @@
       <button id="rotateBtn" class="ghost-btn on" type="button" aria-pressed="true">自動旋轉：開</button>
       <div class="timeline-status">
         <span class="status-kicker">時間軸</span>
-        <span id="statusText" class="status-text">第 1 / 23 段 · 1820–1829 · 十年合計</span>
+        <span id="statusText" class="status-text">第 1 / 10 段 · 2013 · 單一年度</span>
       </div>
     </div>
     <div class="timeline-progress"><div id="progressFill"></div></div>
@@ -516,7 +516,7 @@
       <div id="timeline" class="timeline"></div>
     </div>
     <div class="timeline-foot">
-      <span>長條高度＝該期間東亞合計（平方根刻度，僅供相對比較）</span>
+      <span>長條高度＝該期間三國合計（平方根刻度，僅供相對比較）</span>
       <span>點選時間段可跳轉並暫停</span>
     </div>
   </section>
@@ -529,36 +529,23 @@
           <tr>
             <th>期間</th>
             <th>類型</th>
-            <th>中國</th><th>韓國</th><th>日本</th><th>香港</th><th>台灣</th>
-            <th>東亞合計</th>
+            <th>馬來西亞</th><th>泰國</th><th>緬甸</th>
+            <th>三國合計</th>
             <th>全體移民</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td class='period'>1820–1829</td><td><span class='type '>十年</span></td><td class='num'>3</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>3</td><td class='num'>128,502</td></tr>
-          <tr><td class='period'>1830–1839</td><td><span class='type '>十年</span></td><td class='num'>8</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>8</td><td class='num'>538,381</td></tr>
-          <tr><td class='period'>1840–1849</td><td><span class='type '>十年</span></td><td class='num'>32</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>32</td><td class='num'>1,427,337</td></tr>
-          <tr><td class='period'>1850–1859</td><td><span class='type '>十年</span></td><td class='num'>35,933</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>35,933</td><td class='num'>2,814,554</td></tr>
-          <tr><td class='period'>1860–1869</td><td><span class='type '>十年</span></td><td class='num'>54,028</td><td class='num'>0</td><td class='num'>138</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>54,166</td><td class='num'>2,081,261</td></tr>
-          <tr><td class='period'>1870–1879</td><td><span class='type '>十年</span></td><td class='num'>133,139</td><td class='num'>0</td><td class='num'>193</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>133,332</td><td class='num'>2,742,137</td></tr>
-          <tr><td class='period'>1880–1889</td><td><span class='type '>十年</span></td><td class='num'>65,797</td><td class='num'>0</td><td class='num'>1,583</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>67,380</td><td class='num'>5,248,568</td></tr>
-          <tr><td class='period'>1890–1899</td><td><span class='type '>十年</span></td><td class='num'>15,268</td><td class='num'>0</td><td class='num'>13,998</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>29,266</td><td class='num'>3,694,294</td></tr>
-          <tr><td class='period'>1900–1909</td><td><span class='type '>十年</span></td><td class='num'>19,884</td><td class='num'>0</td><td class='num'>139,712</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>159,596</td><td class='num'>8,202,388</td></tr>
-          <tr><td class='period'>1910–1919</td><td><span class='type '>十年</span></td><td class='num'>20,916</td><td class='num'>0</td><td class='num'>77,125</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>98,041</td><td class='num'>6,347,380</td></tr>
-          <tr><td class='period'>1920–1929</td><td><span class='type '>十年</span></td><td class='num'>30,648</td><td class='num'>0</td><td class='num'>42,057</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>72,705</td><td class='num'>4,295,510</td></tr>
-          <tr><td class='period'>1930–1939</td><td><span class='type '>十年</span></td><td class='num'>5,874</td><td class='num'>0</td><td class='num'>2,683</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>8,557</td><td class='num'>699,375</td></tr>
-          <tr><td class='period'>1940–1949</td><td><span class='type '>十年</span></td><td class='num'>16,072</td><td class='num'>83</td><td class='num'>1,557</td><td class='num'>0</td><td class='num'>0</td><td class='num strong'>17,712</td><td class='num'>856,608</td></tr>
-          <tr><td class='period'>1950–1959</td><td><span class='type '>十年</span></td><td class='num'>8,836</td><td class='num'>4,845</td><td class='num'>41,968</td><td class='num'>13,781</td><td class='num'>721</td><td class='num strong'>70,151</td><td class='num'>2,499,268</td></tr>
-          <tr><td class='period'>1960–1969</td><td><span class='type '>十年</span></td><td class='num'>14,060</td><td class='num'>27,048</td><td class='num'>40,956</td><td class='num'>67,047</td><td class='num'>15,657</td><td class='num strong'>164,768</td><td class='num'>3,213,749</td></tr>
-          <tr><td class='period'>1970–1979</td><td><span class='type '>十年</span></td><td class='num'>17,627</td><td class='num'>241,192</td><td class='num'>52,812</td><td class='num'>117,350</td><td class='num'>83,155</td><td class='num strong'>512,136</td><td class='num'>4,248,203</td></tr>
-          <tr><td class='period'>1980–1989</td><td><span class='type '>十年</span></td><td class='num'>170,897</td><td class='num'>322,708</td><td class='num'>44,150</td><td class='num'>112,132</td><td class='num'>119,051</td><td class='num strong'>768,938</td><td class='num'>6,244,379</td></tr>
-          <tr><td class='period'>1990–1999</td><td><span class='type '>十年</span></td><td class='num'>342,058</td><td class='num'>179,770</td><td class='num'>66,582</td><td class='num'>116,894</td><td class='num'>132,647</td><td class='num strong'>837,951</td><td class='num'>9,775,398</td></tr>
-          <tr><td class='period'>2000–2009</td><td><span class='type '>十年</span></td><td class='num'>591,711</td><td class='num'>209,758</td><td class='num'>84,552</td><td class='num'>57,583</td><td class='num'>92,657</td><td class='num strong'>1,036,261</td><td class='num'>10,299,430</td></tr>
-          <tr><td class='period'>2010–2019</td><td><span class='type '>十年</span></td><td class='num'>707,314</td><td class='num'>201,059</td><td class='num'>59,145</td><td class='num'>27,341</td><td class='num'>53,860</td><td class='num strong'>1,048,719</td><td class='num'>10,633,446</td></tr>
-          <tr><td class='period'>2020</td><td><span class='type single'>單年</span></td><td class='num'>39,642</td><td class='num'>16,021</td><td class='num'>4,153</td><td class='num'>2,143</td><td class='num'>4,759</td><td class='num strong'>66,718</td><td class='num'>707,362</td></tr>
-          <tr><td class='period'>2021</td><td><span class='type single'>單年</span></td><td class='num'>48,072</td><td class='num'>12,352</td><td class='num'>4,336</td><td class='num'>1,602</td><td class='num'>4,233</td><td class='num strong'>70,595</td><td class='num'>740,002</td></tr>
-          <tr><td class='period'>2022</td><td><span class='type single'>單年</span></td><td class='num'>62,022</td><td class='num'>14,899</td><td class='num'>4,248</td><td class='num'>2,564</td><td class='num'>4,714</td><td class='num strong'>88,447</td><td class='num'>1,018,349</td></tr>
-          <tr class='total-row'><td class='period'>1820–2022 合計</td><td><span class='type'>全部</span></td><td class='num'>2,399,841</td><td class='num'>1,229,735</td><td class='num'>681,948</td><td class='num'>518,437</td><td class='num'>511,454</td><td class='num strong'>5,341,415</td><td class='num'>88,455,881</td></tr>
+          <tr><td class='period'>2013</td><td><span class='type single'>單年</span></td><td class='num'>2,477</td><td class='num'>7,583</td><td class='num'>12,565</td><td class='num strong'>22,625</td><td class='num'>990,553</td></tr>
+          <tr><td class='period'>2014</td><td><span class='type single'>單年</span></td><td class='num'>2,622</td><td class='num'>6,197</td><td class='num'>11,144</td><td class='num strong'>19,963</td><td class='num'>1,016,518</td></tr>
+          <tr><td class='period'>2015</td><td><span class='type single'>單年</span></td><td class='num'>2,749</td><td class='num'>7,502</td><td class='num'>12,808</td><td class='num strong'>23,059</td><td class='num'>1,051,031</td></tr>
+          <tr><td class='period'>2016</td><td><span class='type single'>單年</span></td><td class='num'>3,382</td><td class='num'>7,039</td><td class='num'>13,065</td><td class='num strong'>23,486</td><td class='num'>1,183,505</td></tr>
+          <tr><td class='period'>2017</td><td><span class='type single'>單年</span></td><td class='num'>4,109</td><td class='num'>6,311</td><td class='num'>12,897</td><td class='num strong'>23,317</td><td class='num'>1,127,167</td></tr>
+          <tr><td class='period'>2018</td><td><span class='type single'>單年</span></td><td class='num'>3,051</td><td class='num'>5,556</td><td class='num'>8,182</td><td class='num strong'>16,789</td><td class='num'>1,096,611</td></tr>
+          <tr><td class='period'>2019</td><td><span class='type single'>單年</span></td><td class='num'>2,303</td><td class='num'>5,551</td><td class='num'>5,024</td><td class='num strong'>12,878</td><td class='num'>1,031,765</td></tr>
+          <tr><td class='period'>2020</td><td><span class='type single'>單年</span></td><td class='num'>1,898</td><td class='num'>4,177</td><td class='num'>4,000</td><td class='num strong'>10,075</td><td class='num'>707,362</td></tr>
+          <tr><td class='period'>2021</td><td><span class='type single'>單年</span></td><td class='num'>1,605</td><td class='num'>4,037</td><td class='num'>2,143</td><td class='num strong'>7,785</td><td class='num'>740,002</td></tr>
+          <tr><td class='period'>2022</td><td><span class='type single'>單年</span></td><td class='num'>1,573</td><td class='num'>4,632</td><td class='num'>2,879</td><td class='num strong'>9,084</td><td class='num'>1,018,349</td></tr>
+          <tr class='total-row'><td class='period'>2013–2022 合計</td><td><span class='type'>全部</span></td><td class='num'>25,769</td><td class='num'>58,585</td><td class='num'>84,707</td><td class='num strong'>169,061</td><td class='num'>9,962,863</td></tr>
         </tbody>
       </table>
     </div>
@@ -568,12 +555,12 @@
     <div class="source">資料來源：美國國土安全部移民統計年鑑 2022</div>
     <div>
       U.S. Department of Homeland Security, Office of Homeland Security Statistics,
-      <em>Persons Obtaining Lawful Permanent Resident Status by Region and Selected Country of Last Residence: Fiscal Years 1820 to 2022</em>（LPR FY2022, Table 2）。
+      <em>Persons Obtaining Lawful Permanent Resident Status by Region and Country of Birth: Fiscal Years 2013 to 2022</em>（LPR FY2022, Table 3）。
     </div>
     <div>
-      以 Python／pandas 讀取 <a href="./東亞移民.xlsx" download>東亞移民.xlsx</a>，並以 Three.js／globe.gl 繪製 3D 地球桑基圖。本檔已內嵌程式與地球貼圖，可直接雙擊開啟；也建議用本機 HTTP 伺服器瀏覽。
-      弧線粗細代表該國占「本期東亞合計」的比例；1820–2019 為十年期間總和，2020、2021、2022 為單一年度。
-      東亞合計為中國、香港、日本、韓國、台灣之加總，不含蒙古、澳門（原表未單獨列出），且非 DHS 官方分類。
+      以 Python／pandas 讀取 <a href="./馬泰緬移民.xlsx" download>馬泰緬移民.xlsx</a>，並以 Three.js／globe.gl 繪製 3D 地球桑基圖。本檔已內嵌程式與地球貼圖，可直接雙擊開啟；也建議用本機 HTTP 伺服器瀏覽。
+      弧線粗細代表該國占「本期三國合計」的比例；2013–2022 為單一年度（依出生地）。
+      馬來西亞、泰國、緬甸在 DHS Table 2（依最後居住地，1820–2022）未單獨列出，歸於「Other Asia」；本頁因此採用 Table 3（依出生地，FY2013–2022）的官方年度資料，且非 DHS 官方分類。
     </div>
   </footer>
 </div>
@@ -617,7 +604,7 @@ lf.readability=function(t,e){var n=lf(t),r=lf(e);return(Math.max(n.getLuminance(
 
 </script>
 <script>
-const DATA = {"periods":["1820–1829","1830–1839","1840–1849","1850–1859","1860–1869","1870–1879","1880–1889","1890–1899","1900–1909","1910–1919","1920–1929","1930–1939","1940–1949","1950–1959","1960–1969","1970–1979","1980–1989","1990–1999","2000–2009","2010–2019","2020","2021","2022"],"periodTypes":["十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","十年","單年","單年","單年"],"countries":[{"name":"中國","color":"#4E9BF0","lat":39.9,"lng":116.4,"alt":0.3,"counts":[3,8,32,35933,54028,133139,65797,15268,19884,20916,30648,5874,16072,8836,14060,17627,170897,342058,591711,707314,39642,48072,62022],"percentages":[100.0,100.0,100.0,100.0,99.7452,99.8552,97.6506,52.1698,12.459,21.3339,42.1539,68.6456,90.7407,12.5957,8.5332,3.4419,22.2251,40.8208,57.1006,67.4455,59.4172,68.0955,70.1234]},{"name":"韓國","color":"#F5A03C","lat":37.6,"lng":127.0,"alt":0.4,"counts":[0,0,0,0,0,0,0,0,0,0,0,0,83,4845,27048,241192,322708,179770,209758,201059,16021,12352,14899],"percentages":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4686,6.9065,16.4158,47.0953,41.968,21.4535,20.2418,19.1719,24.013,17.497,16.8451]},{"name":"日本","color":"#5FC97A","lat":35.7,"lng":139.7,"alt":0.34,"counts":[0,0,0,0,138,193,1583,13998,139712,77125,42057,2683,1557,41968,40956,52812,44150,66582,84552,59145,4153,4336,4248],"percentages":[0.0,0.0,0.0,0.0,0.2548,0.1448,2.3494,47.8302,87.541,78.6661,57.8461,31.3544,8.7907,59.8252,24.8568,10.3121,5.7417,7.9458,8.1593,5.6397,6.2247,6.1421,4.8029]},{"name":"香港","color":"#C48AD9","lat":22.3,"lng":114.2,"alt":0.46,"counts":[0,0,0,0,0,0,0,0,0,0,0,0,0,13781,67047,117350,112132,116894,57583,27341,2143,1602,2564],"percentages":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19.6448,40.6918,22.9138,14.5827,13.95,5.5568,2.6071,3.212,2.2693,2.8989]},{"name":"台灣","color":"#FF6B6B","lat":25.0,"lng":121.6,"alt":0.52,"counts":[0,0,0,0,0,0,0,0,0,0,0,0,0,721,15657,83155,119051,132647,92657,53860,4759,4233,4714],"percentages":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0278,9.5025,16.2369,15.4825,15.8299,8.9415,5.1358,7.133,5.9962,5.3297]}],"us":{"name":"美國","lat":39.5,"lng":-98.4},"eastTotals":[3,8,32,35933,54166,133332,67380,29266,159596,98041,72705,8557,17712,70151,164768,512136,768938,837951,1036261,1048719,66718,70595,88447],"allTotals":[128502,538381,1427337,2814554,2081261,2742137,5248568,3694294,8202388,6347380,4295510,699375,856608,2499268,3213749,4248203,6244379,9775398,10299430,10633446,707362,740002,1018349],"maxEast":1048719,"maxIndex":19};
+const DATA = {"periods":["2013","2014","2015","2016","2017","2018","2019","2020","2021","2022"],"periodTypes":["單年","單年","單年","單年","單年","單年","單年","單年","單年","單年"],"countries":[{"name":"馬來西亞","color":"#4E9BF0","lat":3.14,"lng":101.69,"alt":0.3,"counts":[2477,2622,2749,3382,4109,3051,2303,1898,1605,1573],"percentages":[10.9481,13.1343,11.9216,14.4001,17.6223,18.1726,17.8832,18.8387,20.6166,17.3162]},{"name":"泰國","color":"#F5A03C","lat":13.76,"lng":100.5,"alt":0.38,"counts":[7583,6197,7502,7039,6311,5556,5551,4177,4037,4632],"percentages":[33.516,31.0424,32.5339,29.971,27.0661,33.0931,43.1045,41.4591,51.8561,50.9908]},{"name":"緬甸","color":"#5FC97A","lat":19.76,"lng":96.08,"alt":0.46,"counts":[12565,11144,12808,13065,12897,8182,5024,4000,2143,2879],"percentages":[55.5359,55.8233,55.5445,55.6289,55.3116,48.7343,39.0123,39.7022,27.5273,31.6931]}],"us":{"name":"美國","lat":39.5,"lng":-98.4},"eastTotals":[22625,19963,23059,23486,23317,16789,12878,10075,7785,9084],"allTotals":[990553,1016518,1051031,1183505,1127167,1096611,1031765,707362,740002,1018349],"maxEast":23486,"maxIndex":3};
 const fmt = n => Number(n).toLocaleString("en-US");
 const pct1 = v => v.toFixed(1);
 const nPeriods = DATA.periods.length;
@@ -697,7 +684,7 @@ function initGlobe() {
     .ringRepeatPeriod(d => d.period)
     .ringAltitude(0.006);
 
-  // 視角：從太平洋上空同時看見東亞與北美
+  // 視角：從太平洋上空同時看見東南亞與北美
   globe.pointOfView({ lat: 32, lng: 178, altitude: 2.35 }, 0);
 
   // 控制項要等 WebGL 渲染迴圈啟動後才可用，因此延後且容錯設定
@@ -762,7 +749,7 @@ function buildArcs(i) {
       count,
       share,
       label: `<div style="font-weight:800;color:#fff">${c.name} → 美國</div>`
-        + `<div style="color:#cfe0f4">${fmt(count)} 人 · 占本期東亞 ${pct1(share)}%</div>`
+        + `<div style="color:#cfe0f4">${fmt(count)} 人 · 占本期三國 ${pct1(share)}%</div>`
         + `<div style="color:#9fb6d4">${DATA.periods[i]}</div>`
     };
   });
@@ -781,7 +768,7 @@ function buildPoints(i) {
     radius: 1.0,
     pointAlt: 0.035,
     label: `<div style="font-weight:800;color:#fff">美國（目的地）</div>`
-      + `<div style="color:#cfe0f4">本期東亞合計 ${fmt(DATA.eastTotals[i])} 人</div>`
+      + `<div style="color:#cfe0f4">本期三國合計 ${fmt(DATA.eastTotals[i])} 人</div>`
   });
   return pts;
 }
@@ -866,8 +853,8 @@ function buildTimeline() {
     btn.type = "button";
     btn.className = "tick";
     btn.dataset.index = String(i);
-    btn.title = `${p}｜東亞合計 ${fmt(total)} 人｜全體移民 ${fmt(all)} 人`;
-    btn.setAttribute("aria-label", `${p}，東亞合計 ${fmt(total)} 人`);
+    btn.title = `${p}｜三國合計 ${fmt(total)} 人｜全體移民 ${fmt(all)} 人`;
+    btn.setAttribute("aria-label", `${p}，三國合計 ${fmt(total)} 人`);
     btn.innerHTML = `<span class="bar" style="height:${h.toFixed(2)}px"></span><span class="tick-label">${shortLabel(p)}</span>`;
     btn.addEventListener("click", () => {
       pause();
